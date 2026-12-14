@@ -1,0 +1,55 @@
+section,section_title,lecture,lecture_title,udemy_lecture_id,udemy_asset_id,udemy_resource_title,notebook
+2,Using Google Colaboratory,8,Google Colab Notebook Demo and First Code,38106344,75311217,Hello World - Google Colab,notebooks/02_google_colab/hello_world_and_tracebacks.ipynb
+2,Using Google Colaboratory,10,What to do when you got an error?,38124436,75311271,Traceback - Interpreting Errors: Colab,notebooks/02_google_colab/hello_world_and_tracebacks.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",11,Section Introduction,39176304,50940082,Notebook for entire Section,notebooks/03_variables_math_comments/00_section_3_all_in_one.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",12,Assigning variables,38106638,50475652,Assigning Variables Jupyter Notebook,notebooks/03_variables_math_comments/01_assigning_variables.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",13,Demo: Variable Assignments,39441046,50939912,Variable Assignments Demonstration - Notebook,notebooks/03_variables_math_comments/02_variable_assignment_demo.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",16,Demo: Math Operators,39469292,50939928,Math Operators Demo - Notebook,notebooks/03_variables_math_comments/03_math_operators.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",17,In-place Addition and Subtraction,39469758,50939946,In-place Addition and Subtraction - Notebook,notebooks/03_variables_math_comments/04_inplace_addition_subtraction.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",20,Demo: Order of Operations,39471806,50939964,Order of Operations : Demo - Notebook,notebooks/03_variables_math_comments/05_order_of_operations.ipynb
+3,"Assignments, Variables, Math Operators, and Comments",22,Demo: Python Comments,39176426,50939978,Python Comments Demostration - Notebook,notebooks/03_variables_math_comments/06_comments.ipynb
+4,Built-in Functions and Import Statements,26,Demo: Built-in Functions,39509814,50936234,Built-in Functions: Demo - Notebook,notebooks/04_builtin_functions_imports/01_builtin_functions.ipynb
+4,Built-in Functions and Import Statements,28,Demo: Import Statements,39509858,50936356,Import Statements: Demo - Notebook,notebooks/04_builtin_functions_imports/02_import_statements.ipynb
+5,Data Types,29,Section Introduction,38106622,50979968,Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,30,"Strings, Integers, and Floats",39542728,50979962,Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,31,Booleans and Typecasting,39542718,50979956,Section Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,32,Tuples,39552682,50980012,Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,33,Lists and Sets,38240436,50979974,Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,34,Dictionary,38240446,50980010,Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,35,None and File-like,38240450,50980016,Colab Notebook,notebooks/05_data_types/01_data_types.ipynb
+5,Data Types,36,Demo: Quick Guess: 2-point Challenge Game,39555814,50980058,Game Demo - Colab Notebook,notebooks/05_data_types/02_quick_guess_game.ipynb
+6,F-Strings,38,F -Strings,39556782,50980582,F-Strings: Colab Notebook,notebooks/06_f_strings/01_f_strings.ipynb
+7,Methods,40,Introducing Methods,38106680,50998648,Methods - Colab Notebook,notebooks/07_methods/01_methods.ipynb
+7,Methods,41,Modifying Data in Lists and Dictionaries,39570202,50998650,Methods - Colab Notebook,notebooks/07_methods/01_methods.ipynb
+7,Methods,42,Demo: Capital Conundrum,39569332,50998702,Capital Conundrum - Colab Notebook,notebooks/07_methods/02_capital_conundrum.ipynb
+7,Methods,43,Demo: The Magic Bag List Methods,39569350,50998670,The Magic Bag - Colab Notebook,notebooks/07_methods/03_magic_bag.ipynb
+8,Comparisons,45,Comparison Operators,38580534,51000724,Comparisons - Colab Notebook,notebooks/08_comparisons/01_comparisons.ipynb
+8,Comparisons,46,Examples of Comparison Operators in Action,39573054,51000728,Comparisons - Colab Notebook,notebooks/08_comparisons/01_comparisons.ipynb
+8,Comparisons,47,Object Identity in Python,39573056,51000742,Comparisons - Colab Notebook,notebooks/08_comparisons/01_comparisons.ipynb
+9,Control Flow,48,Section Overview,38108254,51047796,Section 9 - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,49,If Statements,38580670,51047818,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,50,If/Else-If Statements,39590752,51047822,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,51,If/Else-If /Else Statements,39590766,51047826,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,52,While Loops,38580678,51047832,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,53,Game Loop Explanation,39590816,51047482,Game Loop Explanation,notebooks/09_control_flow/02_game_loop_explanation.ipynb
+9,Control Flow,54,For Loops,38580684,51047844,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,55,Range and Enumerate,39590790,51047850,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,56,"Pass, Break, and Continue",38580702,51047856,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,57,Logic and/or,39590808,51047862,Control Flow - Colab Notebook,notebooks/09_control_flow/01_control_flow.ipynb
+9,Control Flow,58,List Comprehensions,39590824,51047884,Comprehensions - Colab Notebook,notebooks/09_control_flow/03_comprehensions.ipynb
+9,Control Flow,59,Dict Comprehensions,39608228,51047892,Comprehensions - Colab Notebook,notebooks/09_control_flow/03_comprehensions.ipynb
+9,Control Flow,60,Demo: Aethoria Trading Card Duel,38580818,51047896,Aethoria Trading Card Duel - Colab Notebook,notebooks/09_control_flow/04_aethoria_trading_card_duel.ipynb
+10,Writing Functions,62,Simple Functions,38580878,51070620,Custom Functions - Colab Notebook,notebooks/10_writing_functions/01_custom_functions.ipynb
+10,Writing Functions,63,Returning Values from Functions,38580896,51070636,Custom Functions - Colab Notebook,notebooks/10_writing_functions/01_custom_functions.ipynb
+10,Writing Functions,64,Default Return Value,38580902,51070666,Custom Functions - Colab Notebook,notebooks/10_writing_functions/01_custom_functions.ipynb
+10,Writing Functions,65,Positional and Keyword Arguments,39625578,51070704,Custom Functions - Colab Notebook,notebooks/10_writing_functions/01_custom_functions.ipynb
+10,Writing Functions,66,Scope,39625584,51070708,Custom Functions - Colab Notebook,notebooks/10_writing_functions/01_custom_functions.ipynb
+10,Writing Functions,67,Demo: Cirque du Hilarity - Introduction,39627128,51070498,Demonstration: Cirque du Hilarity - Colab Notebook,notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb
+10,Writing Functions,68,Demo: Cirque du Hilarity - Game Plan,39627132,51070500,Demonstration: Cirque du Hilarity - Colab Notebook,notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb
+10,Writing Functions,69,Demo: Cirque du Hilarity - Draw cards,39627148,51070506,Demonstration: Cirque du Hilarity - Colab Notebook,notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb
+10,Writing Functions,70,Demo: Cirque du Hilarity - Choose a Card,39627136,51070508,Demonstration: Cirque du Hilarity - Colab Notebook,notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb
+10,Writing Functions,71,Demo: Cirque du Hilarity - Computer's Turn and Battle,39627138,51070512,Demonstration: Cirque du Hilarity - Colab Notebook,notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb
+10,Writing Functions,72,Demo: Cirque du Hilarity - Game Loop,39627146,51070516,Demonstration: Cirque du Hilarity - Colab Notebook,notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb
+11,Final Project,75,Demo: How to Build Simple Card Games,39670888,51147420,Simple Card Games - Google Colab Notebook,notebooks/11_final_project/01_simple_card_games.ipynb
+11,Final Project,76,Demo: Build Higher or Lower Card Game,39683386,51147460,Higher or Lower Demo - Google Colab Notebook,notebooks/11_final_project/02_higher_or_lower.ipynb
+11,Final Project,78,Using the Requests Module to Access Deck of Cards API,39671814,51147558,Request module and Deck of Cards API - Google Colab Notebook,notebooks/11_final_project/03_requests_deck_of_cards_api.ipynb

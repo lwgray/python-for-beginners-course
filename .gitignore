@@ -1,0 +1,10 @@
+# Private material: assignment solutions and import notes. Never publish.
+_private/
+
+# Jupyter / editors / OS
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+._*
+.vscode/
+.idea/
