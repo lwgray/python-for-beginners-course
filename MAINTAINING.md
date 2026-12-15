@@ -45,6 +45,7 @@ of the current images are in `_private/images_original/`.
 | `notebooks/` | One folder per Udemy section. These are what students open. |
 | `exercises/` | Assignment exercise notebooks that students fill in. Udemy's assignment instructions link to these. |
 | `solutions/` | Assignment solutions, in the same section folders. Public on purpose. |
+| `lightning_lessons/` | Notebooks for free live sessions (a starter to type into and the finished code). Not linked from Udemy. |
 | `course_map.csv` | Which Udemy lecture links to which notebook, including Udemy's lecture and resource IDs. |
 | `tools/update_notebooks.py` | Cleans the notebooks, adds the Colab button to each, and rebuilds the tables in `README.md`. |
 | `_private/` | Not in git (see `.gitignore`). Import notes and original files stay on your computer. |
