@@ -43,6 +43,7 @@ of the current images are in `_private/images_original/`.
 | File | Purpose |
 |---|---|
 | `notebooks/` | One folder per Udemy section. These are what students open. |
+| `exercises/` | Assignment exercise notebooks that students fill in. Udemy's assignment instructions link to these. |
 | `solutions/` | Assignment solutions, in the same section folders. Public on purpose. |
 | `course_map.csv` | Which Udemy lecture links to which notebook, including Udemy's lecture and resource IDs. |
 | `tools/update_notebooks.py` | Cleans the notebooks, adds the Colab button to each, and rebuilds the tables in `README.md`. |
@@ -81,13 +82,24 @@ button is out of date, or the README tables are stale. It warns about notebooks 
 `course_map.csv` that don't exist yet, and about code cells that aren't valid Python.
 Some lessons contain deliberate errors to show tracebacks, so those warnings can be fine.
 
-## Solutions
+## Exercises and solutions
 
-Assignment solutions are public, in `solutions/`, so students can see what they got
-wrong. They use the same section folders as `notebooks/`. Each solution notebook must
-start with a heading `# Solution: <assignment name>`; the tool reads that heading to
-build the solution table in `README.md`.
+Each Udemy assignment has an exercise notebook in `exercises/` and a solution in
+`solutions/`. Both use the same section folders as `notebooks/`, and an exercise and its
+solution share the same file name, for example `exercises/07_methods/02_word_organizer.ipynb`
+and `solutions/07_methods/02_word_organizer.ipynb`.
 
-To add a solution, save it as `solutions/<section folder>/NN_<name>.ipynb`, give it that
-heading, run `python3 tools/update_notebooks.py`, then commit and push. The same code
-is also pasted into each Udemy assignment's answer field.
+Solutions are public on purpose, so students can see what they got wrong.
+
+* An exercise notebook must start with a heading `# Exercise: <assignment name>`.
+* A solution notebook must start with a heading `# Solution: <assignment name>`.
+
+The tool reads those headings to build the assignment table in `README.md`.
+
+To add an assignment, save both notebooks under the right section folder with those
+headings, run `python3 tools/update_notebooks.py`, then commit and push. On Udemy, link
+the assignment's instructions to the exercise's Colab URL, and paste the solution code
+into the assignment's answer field.
+
+**Don't rename or move an exercise** without updating its Udemy assignment, because the
+assignment instructions link to it.
