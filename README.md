@@ -67,7 +67,7 @@ or download everything at once with **Code → Download ZIP** at the top of this
 |---|---|---|
 | [Methods](notebooks/07_methods/01_methods.ipynb) | 40. Introducing Methods<br>41. Modifying Data in Lists and Dictionaries | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/07_methods/01_methods.ipynb) |
 | [Capital conundrum](notebooks/07_methods/02_capital_conundrum.ipynb) | 42. Demo: Capital Conundrum | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/07_methods/02_capital_conundrum.ipynb) |
-| Magic bag | 43. Demo: The Magic Bag List Methods | Coming soon |
+| [Magic bag](notebooks/07_methods/03_magic_bag.ipynb) | 43. Demo: The Magic Bag List Methods | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/07_methods/03_magic_bag.ipynb) |
 
 ### Section 8: Comparisons
 
