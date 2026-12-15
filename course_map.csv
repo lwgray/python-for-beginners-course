@@ -22,7 +22,7 @@ section,section_title,lecture,lecture_title,udemy_lecture_id,udemy_asset_id,udem
 7,Methods,40,Introducing Methods,38106680,79123781,Methods - Colab Notebook,notebooks/07_methods/01_methods.ipynb
 7,Methods,41,Modifying Data in Lists and Dictionaries,39570202,79123785,Methods - Colab Notebook,notebooks/07_methods/01_methods.ipynb
 7,Methods,42,Demo: Capital Conundrum,39569332,79123791,Capital Conundrum - Colab Notebook,notebooks/07_methods/02_capital_conundrum.ipynb
-7,Methods,43,Demo: The Magic Bag List Methods,39569350,,The Magic Bag - Colab Notebook,notebooks/07_methods/03_magic_bag.ipynb
+7,Methods,43,Demo: The Magic Bag List Methods,39569350,79126339,The Magic Bag - Colab Notebook,notebooks/07_methods/03_magic_bag.ipynb
 8,Comparisons,45,Comparison Operators,38580534,79123793,Comparisons - Colab Notebook,notebooks/08_comparisons/01_comparisons.ipynb
 8,Comparisons,46,Examples of Comparison Operators in Action,39573054,79123799,Comparisons - Colab Notebook,notebooks/08_comparisons/01_comparisons.ipynb
 8,Comparisons,47,Object Identity in Python,39573056,79123803,Comparisons - Colab Notebook,notebooks/08_comparisons/01_comparisons.ipynb
