@@ -3,7 +3,7 @@
 Each Udemy lecture links to a notebook in this repo through an "Open in Colab" URL:
 
 ```
-https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/<path to notebook>
+https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/<path to notebook>
 ```
 
 Colab always opens the latest version on the `main` branch. That means:
@@ -21,7 +21,7 @@ section. Notebooks point to images by their full GitHub address, because Colab c
 follow a relative path like `../images/x.png`:
 
 ```
-![if statement](https://raw.githubusercontent.com/lwgray/python-for-beginners-udemy/main/images/09_control_flow/if-statement.png)
+![if statement](https://raw.githubusercontent.com/lwgray/python-for-beginners-course/main/images/09_control_flow/if-statement.png)
 ```
 
 To add an image:
@@ -43,9 +43,10 @@ of the current images are in `_private/images_original/`.
 | File | Purpose |
 |---|---|
 | `notebooks/` | One folder per Udemy section. These are what students open. |
+| `solutions/` | Assignment solutions, in the same section folders. Public on purpose. |
 | `course_map.csv` | Which Udemy lecture links to which notebook, including Udemy's lecture and resource IDs. |
 | `tools/update_notebooks.py` | Cleans the notebooks, adds the Colab button to each, and rebuilds the tables in `README.md`. |
-| `_private/` | Not in git (see `.gitignore`). Assignment solutions and import notes stay on your computer. |
+| `_private/` | Not in git (see `.gitignore`). Import notes and original files stay on your computer. |
 
 ## Editing a notebook
 
@@ -82,6 +83,11 @@ Some lessons contain deliberate errors to show tracebacks, so those warnings can
 
 ## Solutions
 
-Assignment solutions are deliberately **not** in this public repo. They live inside
-each Udemy assignment's answer field, which students see only after they submit
-their own attempt. Your local copies are in `_private/solutions/`.
+Assignment solutions are public, in `solutions/`, so students can see what they got
+wrong. They use the same section folders as `notebooks/`. Each solution notebook must
+start with a heading `# Solution: <assignment name>`; the tool reads that heading to
+build the solution table in `README.md`.
+
+To add a solution, save it as `solutions/<section folder>/NN_<name>.ipynb`, give it that
+heading, run `python3 tools/update_notebooks.py`, then commit and push. The same code
+is also pasted into each Udemy assignment's answer field.

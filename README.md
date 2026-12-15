@@ -1,8 +1,8 @@
 # Python for Beginners: Course Notebooks
 
-These are the Jupyter notebooks for the Udemy course
-[Python for Beginners: Foundation for AI & Machine Learning](https://www.udemy.com/course/easy-python-programming-for-absolute-beginners-r/)
-by Dr. Lawrence Gray.
+These are the Jupyter notebooks and assignment solutions for the course
+**Python for Beginners: Foundation for AI & Machine Learning** by Dr. Lawrence Gray,
+available on [Udemy](https://www.udemy.com/course/easy-python-programming-for-absolute-beginners-r/).
 
 You don't need to install anything. Every notebook opens in **Google Colab**, a free
 service that runs Python in your web browser. All you need is a Google account.
@@ -27,79 +27,108 @@ or download everything at once with **Code → Download ZIP** at the top of this
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Hello world and tracebacks](notebooks/02_google_colab/hello_world_and_tracebacks.ipynb) | 8. Google Colab Notebook Demo and First Code<br>10. What to do when you got an error? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/02_google_colab/hello_world_and_tracebacks.ipynb) |
+| [Hello world and tracebacks](notebooks/02_google_colab/hello_world_and_tracebacks.ipynb) | 8. Google Colab Notebook Demo and First Code<br>10. What to do when you got an error? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/02_google_colab/hello_world_and_tracebacks.ipynb) |
 
 ### Section 3: Assignments, Variables, Math Operators, and Comments
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Section 3 all in one](notebooks/03_variables_math_comments/00_section_3_all_in_one.ipynb) | 11. Section Introduction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/00_section_3_all_in_one.ipynb) |
-| [Assigning variables](notebooks/03_variables_math_comments/01_assigning_variables.ipynb) | 12. Assigning variables | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/01_assigning_variables.ipynb) |
-| [Variable assignment demo](notebooks/03_variables_math_comments/02_variable_assignment_demo.ipynb) | 13. Demo: Variable Assignments | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/02_variable_assignment_demo.ipynb) |
-| [Math operators](notebooks/03_variables_math_comments/03_math_operators.ipynb) | 16. Demo: Math Operators | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/03_math_operators.ipynb) |
-| [Inplace addition subtraction](notebooks/03_variables_math_comments/04_inplace_addition_subtraction.ipynb) | 17. In-place Addition and Subtraction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/04_inplace_addition_subtraction.ipynb) |
-| [Order of operations](notebooks/03_variables_math_comments/05_order_of_operations.ipynb) | 20. Demo: Order of Operations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/05_order_of_operations.ipynb) |
-| [Comments](notebooks/03_variables_math_comments/06_comments.ipynb) | 22. Demo: Python Comments | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/03_variables_math_comments/06_comments.ipynb) |
+| [Section 3 all in one](notebooks/03_variables_math_comments/00_section_3_all_in_one.ipynb) | 11. Section Introduction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/00_section_3_all_in_one.ipynb) |
+| [Assigning variables](notebooks/03_variables_math_comments/01_assigning_variables.ipynb) | 12. Assigning variables | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/01_assigning_variables.ipynb) |
+| [Variable assignment demo](notebooks/03_variables_math_comments/02_variable_assignment_demo.ipynb) | 13. Demo: Variable Assignments | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/02_variable_assignment_demo.ipynb) |
+| [Math operators](notebooks/03_variables_math_comments/03_math_operators.ipynb) | 16. Demo: Math Operators | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/03_math_operators.ipynb) |
+| [Inplace addition subtraction](notebooks/03_variables_math_comments/04_inplace_addition_subtraction.ipynb) | 17. In-place Addition and Subtraction | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/04_inplace_addition_subtraction.ipynb) |
+| [Order of operations](notebooks/03_variables_math_comments/05_order_of_operations.ipynb) | 20. Demo: Order of Operations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/05_order_of_operations.ipynb) |
+| [Comments](notebooks/03_variables_math_comments/06_comments.ipynb) | 22. Demo: Python Comments | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/03_variables_math_comments/06_comments.ipynb) |
 
 ### Section 4: Built-in Functions and Import Statements
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Builtin functions](notebooks/04_builtin_functions_imports/01_builtin_functions.ipynb) | 26. Demo: Built-in Functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/04_builtin_functions_imports/01_builtin_functions.ipynb) |
-| [Import statements](notebooks/04_builtin_functions_imports/02_import_statements.ipynb) | 28. Demo: Import Statements | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/04_builtin_functions_imports/02_import_statements.ipynb) |
+| [Builtin functions](notebooks/04_builtin_functions_imports/01_builtin_functions.ipynb) | 26. Demo: Built-in Functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/04_builtin_functions_imports/01_builtin_functions.ipynb) |
+| [Import statements](notebooks/04_builtin_functions_imports/02_import_statements.ipynb) | 28. Demo: Import Statements | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/04_builtin_functions_imports/02_import_statements.ipynb) |
 
 ### Section 5: Data Types
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Data types](notebooks/05_data_types/01_data_types.ipynb) | 29. Section Introduction<br>30. Strings, Integers, and Floats<br>31. Booleans and Typecasting<br>32. Tuples<br>33. Lists and Sets<br>34. Dictionary<br>35. None and File-like | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/05_data_types/01_data_types.ipynb) |
-| [Quick guess game](notebooks/05_data_types/02_quick_guess_game.ipynb) | 36. Demo: Quick Guess: 2-point Challenge Game | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/05_data_types/02_quick_guess_game.ipynb) |
+| [Data types](notebooks/05_data_types/01_data_types.ipynb) | 29. Section Introduction<br>30. Strings, Integers, and Floats<br>31. Booleans and Typecasting<br>32. Tuples<br>33. Lists and Sets<br>34. Dictionary<br>35. None and File-like | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/05_data_types/01_data_types.ipynb) |
+| [Quick guess game](notebooks/05_data_types/02_quick_guess_game.ipynb) | 36. Demo: Quick Guess: 2-point Challenge Game | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/05_data_types/02_quick_guess_game.ipynb) |
 
 ### Section 6: F-Strings
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [F strings](notebooks/06_f_strings/01_f_strings.ipynb) | 38. F -Strings | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/06_f_strings/01_f_strings.ipynb) |
+| [F strings](notebooks/06_f_strings/01_f_strings.ipynb) | 38. F -Strings | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/06_f_strings/01_f_strings.ipynb) |
 
 ### Section 7: Methods
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Methods](notebooks/07_methods/01_methods.ipynb) | 40. Introducing Methods<br>41. Modifying Data in Lists and Dictionaries | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/07_methods/01_methods.ipynb) |
-| [Capital conundrum](notebooks/07_methods/02_capital_conundrum.ipynb) | 42. Demo: Capital Conundrum | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/07_methods/02_capital_conundrum.ipynb) |
-| [Magic bag](notebooks/07_methods/03_magic_bag.ipynb) | 43. Demo: The Magic Bag List Methods | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/07_methods/03_magic_bag.ipynb) |
+| [Methods](notebooks/07_methods/01_methods.ipynb) | 40. Introducing Methods<br>41. Modifying Data in Lists and Dictionaries | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/07_methods/01_methods.ipynb) |
+| [Capital conundrum](notebooks/07_methods/02_capital_conundrum.ipynb) | 42. Demo: Capital Conundrum | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/07_methods/02_capital_conundrum.ipynb) |
+| [Magic bag](notebooks/07_methods/03_magic_bag.ipynb) | 43. Demo: The Magic Bag List Methods | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/07_methods/03_magic_bag.ipynb) |
 
 ### Section 8: Comparisons
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Comparisons](notebooks/08_comparisons/01_comparisons.ipynb) | 45. Comparison Operators<br>46. Examples of Comparison Operators in Action<br>47. Object Identity in Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/08_comparisons/01_comparisons.ipynb) |
+| [Comparisons](notebooks/08_comparisons/01_comparisons.ipynb) | 45. Comparison Operators<br>46. Examples of Comparison Operators in Action<br>47. Object Identity in Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/08_comparisons/01_comparisons.ipynb) |
 
 ### Section 9: Control Flow
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Control flow](notebooks/09_control_flow/01_control_flow.ipynb) | 48. Section Overview<br>49. If Statements<br>50. If/Else-If Statements<br>51. If/Else-If /Else Statements<br>52. While Loops<br>54. For Loops<br>55. Range and Enumerate<br>56. Pass, Break, and Continue<br>57. Logic and/or | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/09_control_flow/01_control_flow.ipynb) |
-| [Game loop explanation](notebooks/09_control_flow/02_game_loop_explanation.ipynb) | 53. Game Loop Explanation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/09_control_flow/02_game_loop_explanation.ipynb) |
-| [Comprehensions](notebooks/09_control_flow/03_comprehensions.ipynb) | 58. List Comprehensions<br>59. Dict Comprehensions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/09_control_flow/03_comprehensions.ipynb) |
-| [Aethoria trading card duel](notebooks/09_control_flow/04_aethoria_trading_card_duel.ipynb) | 60. Demo: Aethoria Trading Card Duel | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/09_control_flow/04_aethoria_trading_card_duel.ipynb) |
+| [Control flow](notebooks/09_control_flow/01_control_flow.ipynb) | 48. Section Overview<br>49. If Statements<br>50. If/Else-If Statements<br>51. If/Else-If /Else Statements<br>52. While Loops<br>54. For Loops<br>55. Range and Enumerate<br>56. Pass, Break, and Continue<br>57. Logic and/or | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/09_control_flow/01_control_flow.ipynb) |
+| [Game loop explanation](notebooks/09_control_flow/02_game_loop_explanation.ipynb) | 53. Game Loop Explanation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/09_control_flow/02_game_loop_explanation.ipynb) |
+| [Comprehensions](notebooks/09_control_flow/03_comprehensions.ipynb) | 58. List Comprehensions<br>59. Dict Comprehensions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/09_control_flow/03_comprehensions.ipynb) |
+| [Aethoria trading card duel](notebooks/09_control_flow/04_aethoria_trading_card_duel.ipynb) | 60. Demo: Aethoria Trading Card Duel | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/09_control_flow/04_aethoria_trading_card_duel.ipynb) |
 
 ### Section 10: Writing Functions
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Custom functions](notebooks/10_writing_functions/01_custom_functions.ipynb) | 62. Simple Functions<br>63. Returning Values from Functions<br>64. Default Return Value<br>65. Positional and Keyword Arguments<br>66. Scope | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/10_writing_functions/01_custom_functions.ipynb) |
-| [Cirque du hilarity](notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb) | 67. Demo: Cirque du Hilarity - Introduction<br>68. Demo: Cirque du Hilarity - Game Plan<br>69. Demo: Cirque du Hilarity - Draw cards<br>70. Demo: Cirque du Hilarity - Choose a Card<br>71. Demo: Cirque du Hilarity - Computer's Turn and Battle<br>72. Demo: Cirque du Hilarity - Game Loop | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb) |
+| [Custom functions](notebooks/10_writing_functions/01_custom_functions.ipynb) | 62. Simple Functions<br>63. Returning Values from Functions<br>64. Default Return Value<br>65. Positional and Keyword Arguments<br>66. Scope | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/10_writing_functions/01_custom_functions.ipynb) |
+| [Cirque du hilarity](notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb) | 67. Demo: Cirque du Hilarity - Introduction<br>68. Demo: Cirque du Hilarity - Game Plan<br>69. Demo: Cirque du Hilarity - Draw cards<br>70. Demo: Cirque du Hilarity - Choose a Card<br>71. Demo: Cirque du Hilarity - Computer's Turn and Battle<br>72. Demo: Cirque du Hilarity - Game Loop | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/10_writing_functions/02_cirque_du_hilarity.ipynb) |
 
 ### Section 11: Final Project
 
 | Notebook | Used in lectures | Open |
 |---|---|---|
-| [Simple card games](notebooks/11_final_project/01_simple_card_games.ipynb) | 75. Demo: How to Build Simple Card Games | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/11_final_project/01_simple_card_games.ipynb) |
-| [Higher or lower](notebooks/11_final_project/02_higher_or_lower.ipynb) | 76. Demo: Build Higher or Lower Card Game | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/11_final_project/02_higher_or_lower.ipynb) |
-| [Requests deck of cards api](notebooks/11_final_project/03_requests_deck_of_cards_api.ipynb) | 78. Using the Requests Module to Access Deck of Cards API | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-udemy/blob/main/notebooks/11_final_project/03_requests_deck_of_cards_api.ipynb) |
+| [Simple card games](notebooks/11_final_project/01_simple_card_games.ipynb) | 75. Demo: How to Build Simple Card Games | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/11_final_project/01_simple_card_games.ipynb) |
+| [Higher or lower](notebooks/11_final_project/02_higher_or_lower.ipynb) | 76. Demo: Build Higher or Lower Card Game | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/11_final_project/02_higher_or_lower.ipynb) |
+| [Requests deck of cards api](notebooks/11_final_project/03_requests_deck_of_cards_api.ipynb) | 78. Using the Requests Module to Access Deck of Cards API | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/notebooks/11_final_project/03_requests_deck_of_cards_api.ipynb) |
 
 <!-- END NOTEBOOK TABLES -->
+
+## Assignment solutions
+
+Every assignment has a worked solution here, so you can check your work and see
+what you got wrong. Try the assignment yourself first: you learn far more from
+getting stuck and finding your way out than from reading an answer.
+
+<!-- BEGIN SOLUTION TABLE (generated by tools/update_notebooks.py; do not edit by hand) -->
+
+| Section | Assignment | Open |
+|---|---|---|
+| 3. Assignments, Variables, Math Operators, and Comments | [Body Mass Index Calculation Assignment](solutions/03_variables_math_comments/01_body_mass_index.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/03_variables_math_comments/01_body_mass_index.ipynb) |
+| 4. Built-in Functions and Import Statements | [Guess a Secret Word](solutions/04_builtin_functions_imports/01_guess_a_secret_word.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/04_builtin_functions_imports/01_guess_a_secret_word.ipynb) |
+| 4. Built-in Functions and Import Statements | [Simple Random Number Generator](solutions/04_builtin_functions_imports/02_simple_random_number_generator.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/04_builtin_functions_imports/02_simple_random_number_generator.ipynb) |
+| 5. Data Types | [Understanding Python Data Types](solutions/05_data_types/01_understanding_data_types.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/05_data_types/01_understanding_data_types.ipynb) |
+| 5. Data Types | [Understanding Python Data Types: Part II](solutions/05_data_types/02_understanding_data_types_part_2.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/05_data_types/02_understanding_data_types_part_2.ipynb) |
+| 7. Methods | [The Alchemy of Strings](solutions/07_methods/01_alchemy_of_strings.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/07_methods/01_alchemy_of_strings.ipynb) |
+| 7. Methods | [Word Organizer](solutions/07_methods/02_word_organizer.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/07_methods/02_word_organizer.ipynb) |
+| 8. Comparisons | [Great Operator Safari](solutions/08_comparisons/01_great_operator_safari.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/08_comparisons/01_great_operator_safari.ipynb) |
+| 9. Control Flow | [High Card Showdown: The Ultimate Card Duel](solutions/09_control_flow/01_high_card_showdown.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/09_control_flow/01_high_card_showdown.ipynb) |
+| 9. Control Flow | [Lucky Lottery: The Ultimate Number Match Game](solutions/09_control_flow/02_lucky_lottery.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/09_control_flow/02_lucky_lottery.ipynb) |
+| 10. Writing Functions | [Slice 'n Dice Those Tricky Problems](solutions/10_writing_functions/01_slice_n_dice.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/10_writing_functions/01_slice_n_dice.ipynb) |
+| 10. Writing Functions | [Function Follies](solutions/10_writing_functions/02_function_follies.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/10_writing_functions/02_function_follies.ipynb) |
+| 10. Writing Functions | [Circus Showdown](solutions/10_writing_functions/03_circus_showdown.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/10_writing_functions/03_circus_showdown.ipynb) |
+| 10. Writing Functions | [Number Duel](solutions/10_writing_functions/04_number_duel.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/10_writing_functions/04_number_duel.ipynb) |
+| 11. Final Project | [Modify Higher or Lower Card with Deck of Cards API](solutions/11_final_project/01_modify_higher_or_lower.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/11_final_project/01_modify_higher_or_lower.ipynb) |
+| 11. Final Project | [Build a Black Jack Card Game (Final Project)](solutions/11_final_project/02_blackjack.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lwgray/python-for-beginners-course/blob/main/solutions/11_final_project/02_blackjack.ipynb) |
+
+<!-- END SOLUTION TABLE -->
 
 ## Something not working?
 
