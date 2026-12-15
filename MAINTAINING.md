@@ -13,8 +13,30 @@ Colab always opens the latest version on the `main` branch. That means:
 * **Renaming or moving a notebook breaks its Udemy link.** Avoid it. If you must,
   update the lecture's resource on Udemy too (`course_map.csv` tells you which lectures).
 * **Deleting this repo, renaming it, or making it private breaks every link.**
-* **The Data Types notebook loads two diagrams (`dictionary.png`, `lists.png`) from the
-  public `lwgray/python_workshop` repo.** Keep that repo public, or move the images here.
+
+## Images
+
+Every image a notebook shows lives in `images/`, in a folder named after the notebook's
+section. Notebooks point to images by their full GitHub address, because Colab can't
+follow a relative path like `../images/x.png`:
+
+```
+![if statement](https://raw.githubusercontent.com/lwgray/python-for-beginners-udemy/main/images/09_control_flow/if-statement.png)
+```
+
+To add an image:
+
+1. Save it in `images/<section folder>/` with a name that has no spaces. Use PNG for
+   diagrams and JPEG for photos, about 800 pixels wide at most; notebooks show them at
+   400.
+2. Reference it with the address above, commit, and push. It appears in Colab once the
+   push is done.
+
+Don't use free image hosts (ImgBB, Imgur and so on). Before this repo existed, the
+Control Flow diagrams were on ImgBB and loaded very slowly or not at all for some
+students. `tools/update_notebooks.py` warns if any notebook uses an image from outside
+this repo, and errors if a referenced image is missing from `images/`. Full-size originals
+of the current images are in `_private/images_original/`.
 
 ## Files
 

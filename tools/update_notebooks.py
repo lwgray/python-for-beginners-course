@@ -13,7 +13,8 @@ What it does
 * Puts an "Open in Colab" badge cell at the top of each notebook.
 * Rebuilds the notebook tables in README.md from course_map.csv.
 * Warns about notebooks listed in course_map.csv that do not exist yet, notebooks
-  that are not listed in course_map.csv, and code cells that do not parse.
+  that are not listed in course_map.csv, code cells that do not parse, and images
+  hosted outside this repo. A repo image whose file is missing is an error.
 
 Only the Python standard library is used.
 """
@@ -23,6 +24,7 @@ import argparse
 import ast
 import csv
 import json
+import re
 import sys
 from collections import OrderedDict
 from pathlib import Path
@@ -129,6 +131,35 @@ def code_problems(nb: dict) -> list[str]:
     return problems
 
 
+IMAGE_BASE = f"https://raw.githubusercontent.com/{GITHUB_USER}/{REPO_NAME}/{BRANCH}/images/"
+IMAGE_RE = re.compile(r"""!\[[^\]]*\]\(\s*([^)\s]+)|<img[^>]+src=["']([^"']+)""")
+
+
+def image_problems(nb: dict) -> tuple[list[str], list[str]]:
+    """Check every image a notebook's text cells show.
+
+    Images should live in this repo's images/ folder and be referenced by their
+    raw.githubusercontent.com URL (Colab cannot follow relative paths). Returns
+    (errors, warnings): an error for a repo image whose file is missing, a warning
+    for an image hosted anywhere else.
+    """
+    errors, warnings = [], []
+    for i, cell in enumerate(nb["cells"]):
+        if cell["cell_type"] != "markdown" or BADGE_TAG in cell.get("metadata", {}).get("tags", []):
+            continue
+        for match in IMAGE_RE.finditer("".join(cell["source"])):
+            url = match.group(1) or match.group(2)
+            if url.startswith("attachment:"):
+                continue
+            if url.startswith(IMAGE_BASE):
+                local = ROOT / "images" / url[len(IMAGE_BASE):]
+                if not local.is_file():
+                    errors.append(f"cell {i}: image not found in repo: images/{url[len(IMAGE_BASE):]}")
+            else:
+                warnings.append(f"cell {i}: image hosted outside this repo ({url}); move it to images/")
+    return errors, warnings
+
+
 def read_map() -> list[dict]:
     with MAP_FILE.open(newline="", encoding="utf-8") as fh:
         return list(csv.DictReader(fh))
@@ -198,6 +229,9 @@ def main() -> int:
 
         for problem in code_problems(cleaned):
             warnings.append(f"{rel}: {problem}")
+        img_errors, img_warnings = image_problems(cleaned)
+        errors.extend(f"{rel}: {p}" for p in img_errors)
+        warnings.extend(f"{rel}: {p}" for p in img_warnings)
         if rel not in mapped:
             warnings.append(f"{rel}: not listed in course_map.csv (no Udemy lecture points to it)")
 
